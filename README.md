@@ -1,16 +1,17 @@
-## Hi there 👋
+### Hi, I'm iiyuki
 
-<!--
-**iiyuki889/iiyuki889** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[![Profile views](https://komarev.com/ghpvc/?username=iiyuki889)](https://github.com/iiyuki889)
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+写真とバイクが好きな学生です。  
+<sub>I'm a student who enjoys photography and motorcycles.</sub>
+
+新しい技術を探求することを楽しんでいます。  
+<sub>I enjoy exploring new technologies.</sub>
+
+勉強中の言語：Python・Rust・TypeScript  
+<sub>Currently learning Python, Rust, and TypeScript.</sub>
+
+## ポートフォリオ
+[iiyukiのポートフォリオサイト](https://iiyuki889.github.io/)
